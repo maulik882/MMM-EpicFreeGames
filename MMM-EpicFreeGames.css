@@ -1,0 +1,67 @@
+.efg-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.efg-card {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s;
+}
+
+.efg-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.efg-details {
+    padding: 12px;
+}
+
+.efg-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.efg-promo-info {
+    font-size: 0.85em;
+    color: #ccc;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.efg-tag {
+    background-color: #0074e4;
+    /* Epic Blue */
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.efg-price {
+    font-size: 0.9em;
+    text-align: right;
+    margin-top: 5px;
+}
+
+.efg-old-price {
+    text-decoration: line-through;
+    color: #777;
+    margin-right: 8px;
+}
+
+.efg-new-price {
+    color: #fff;
+    font-weight: bold;
+}
